@@ -1,0 +1,88 @@
+:root {
+  --paper: #ECE7DA;
+  --panel: #F5F1E6;
+  --ink: #211F1A;
+  --ink-dim: #5B564A;
+  --line: #D9D0BB;
+  --steel: #4E6570;
+  --phosphor: #E08A1E;
+  --on-phosphor: #1B1400;
+  --nominal: #4C7C4F;
+  --caution: #B4791B;
+  --critical: #A6392F;
+  --shadow: rgba(33, 31, 26, 0.10);
+  --scope-glass: #14100A;
+  --scope-trace: #FFB44D;
+  --scope-grid: rgba(255, 180, 77, 0.14);
+
+  --font-display: "Futura", "Century Gothic", "Avenir Next Condensed", sans-serif;
+  --font-body: "Avenir Next", "Avenir", "Optima", -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "SF Mono", ui-monospace, "Cascadia Mono", Consolas, "Roboto Mono", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0D1013;
+    --panel: #12161A;
+    --ink: #ECE3D0;
+    --ink-dim: #9BA6A0;
+    --line: #262B2F;
+    --steel: #7C93A0;
+    --phosphor: #FFB44D;
+    --on-phosphor: #1B1400;
+    --nominal: #7FBF83;
+    --caution: #E0A63A;
+    --critical: #E2695C;
+    --shadow: rgba(0, 0, 0, 0.45);
+    --scope-glass: #0A0806;
+    --scope-trace: #FFC069;
+    --scope-grid: rgba(255, 180, 77, 0.10);
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #0D1013;
+  --panel: #12161A;
+  --ink: #ECE3D0;
+  --ink-dim: #9BA6A0;
+  --line: #262B2F;
+  --steel: #7C93A0;
+  --phosphor: #FFB44D;
+  --on-phosphor: #1B1400;
+  --nominal: #7FBF83;
+  --caution: #E0A63A;
+  --critical: #E2695C;
+  --shadow: rgba(0, 0, 0, 0.45);
+  --scope-glass: #0A0806;
+  --scope-trace: #FFC069;
+  --scope-grid: rgba(255, 180, 77, 0.10);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--phosphor);
+}
+
+:focus-visible {
+  outline: 2px solid var(--phosphor);
+  outline-offset: 3px;
+}
