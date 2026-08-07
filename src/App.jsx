@@ -34,19 +34,19 @@ export default function App() {
         <span className="status">
           <span className="led" /> SYSTEM NOMINAL
         </span>
-        <span>PHOSPHOR / TEACHING</span>
+        <span>BUSHO / STUDY CONSOLE</span>
       </div>
 
       <div className="wrap">
         <section className="hero">
           <RadarSweep />
-          <p className="eyebrow">Color · Type · Components</p>
+          <p className="eyebrow">Busho — a study console for high school</p>
           <h1>Built like a flight console</h1>
           <p className="lede">
             Every gauge here means something. <strong>Amber</strong> marks the one thing that
-            should pull your eye first. <strong>Steel</strong> does the quiet structural work.
-            The semantic trio — nominal, caution, critical — never touches the accent, so status
-            stays legible even under the brand.
+            should pull your eye first — an assignment due, a grade that dropped. <strong>Steel</strong> does
+            the quiet structural work. The semantic trio — nominal, caution, critical — never
+            touches the accent, so your progress stays legible even under the brand.
           </p>
         </section>
 
@@ -203,7 +203,7 @@ export default function App() {
         </section>
 
         <footer>
-          <span>Phosphor — teaching site</span>
+          <span>Busho — study console</span>
           <span>Palette · Type · Components · No real telemetry</span>
         </footer>
       </div>
