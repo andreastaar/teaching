@@ -1,0 +1,3 @@
+apis/.env
+*.env
+!apis/.env.example
